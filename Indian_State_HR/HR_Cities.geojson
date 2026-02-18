@@ -1,0 +1,21 @@
+{
+"type": "FeatureCollection",
+"name": "HR_Cities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Chandigarh", "type": "Capital" }, "geometry": { "type": "Point", "coordinates": [ 76.7794, 30.7333 ] } },
+{ "type": "Feature", "properties": { "name": "Faridabad", "type": "Metro" }, "geometry": { "type": "Point", "coordinates": [ 77.3178, 28.4089 ] } },
+{ "type": "Feature", "properties": { "name": "Gurgaon", "type": "Metro" }, "geometry": { "type": "Point", "coordinates": [ 77.0266, 28.4595 ] } },
+{ "type": "Feature", "properties": { "name": "Hisar", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 75.7217, 29.1492 ] } },
+{ "type": "Feature", "properties": { "name": "Rohtak", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.6066, 28.8955 ] } },
+{ "type": "Feature", "properties": { "name": "Panipat", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.9635, 29.3909 ] } },
+{ "type": "Feature", "properties": { "name": "Karnal", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.9905, 29.6857 ] } },
+{ "type": "Feature", "properties": { "name": "Ambala", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.7767, 30.3782 ] } },
+{ "type": "Feature", "properties": { "name": "Sonipat", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 77.0151, 28.9931 ] } },
+{ "type": "Feature", "properties": { "name": "Yamunanagar", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 77.2674, 30.129 ] } },
+{ "type": "Feature", "properties": { "name": "Bhiwani", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.1322, 28.7975 ] } },
+{ "type": "Feature", "properties": { "name": "Sirsa", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 75.0267, 29.533 ] } },
+{ "type": "Feature", "properties": { "name": "Kurukshetra", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.8783, 29.9695 ] } },
+{ "type": "Feature", "properties": { "name": "Panchkula", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.8606, 30.6942 ] } }
+]
+}

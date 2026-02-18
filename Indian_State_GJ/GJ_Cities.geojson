@@ -1,0 +1,24 @@
+{
+"type": "FeatureCollection",
+"name": "GJ_Cities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Gandhinagar", "type": "Capital" }, "geometry": { "type": "Point", "coordinates": [ 72.6369, 23.2156 ] } },
+{ "type": "Feature", "properties": { "name": "Ahmedabad", "type": "Metro" }, "geometry": { "type": "Point", "coordinates": [ 72.5714, 23.0225 ] } },
+{ "type": "Feature", "properties": { "name": "Surat", "type": "Metro" }, "geometry": { "type": "Point", "coordinates": [ 72.8311, 21.1702 ] } },
+{ "type": "Feature", "properties": { "name": "Vadodara", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 73.1812, 22.3072 ] } },
+{ "type": "Feature", "properties": { "name": "Rajkot", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 70.8022, 22.3039 ] } },
+{ "type": "Feature", "properties": { "name": "Bhavnagar", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 72.1519, 21.7645 ] } },
+{ "type": "Feature", "properties": { "name": "Jamnagar", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 70.0577, 22.4707 ] } },
+{ "type": "Feature", "properties": { "name": "Junagadh", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 70.4579, 21.5222 ] } },
+{ "type": "Feature", "properties": { "name": "Anand", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 72.9289, 22.5645 ] } },
+{ "type": "Feature", "properties": { "name": "Navsari", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 72.952, 20.9467 ] } },
+{ "type": "Feature", "properties": { "name": "Morbi", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 70.8378, 22.8173 ] } },
+{ "type": "Feature", "properties": { "name": "Surendranagar", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 71.6481, 22.7279 ] } },
+{ "type": "Feature", "properties": { "name": "Bharuch", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 72.9959, 21.7051 ] } },
+{ "type": "Feature", "properties": { "name": "Porbandar", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 69.6293, 21.6417 ] } },
+{ "type": "Feature", "properties": { "name": "Mehsana", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 72.3693, 23.5879 ] } },
+{ "type": "Feature", "properties": { "name": "Palanpur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 72.4382, 24.1725 ] } },
+{ "type": "Feature", "properties": { "name": "Dahod", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 74.254, 22.8341 ] } }
+]
+}

@@ -1,0 +1,23 @@
+{
+"type": "FeatureCollection",
+"name": "BI_Cities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Patna", "type": "Capital" }, "geometry": { "type": "Point", "coordinates": [ 85.1376, 25.5941 ] } },
+{ "type": "Feature", "properties": { "name": "Gaya", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 85.0002, 24.7955 ] } },
+{ "type": "Feature", "properties": { "name": "Bhagalpur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 87.0095, 25.2425 ] } },
+{ "type": "Feature", "properties": { "name": "Muzaffarpur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 85.391, 26.1197 ] } },
+{ "type": "Feature", "properties": { "name": "Darbhanga", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 85.8918, 26.1542 ] } },
+{ "type": "Feature", "properties": { "name": "Purnia", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 87.4753, 25.7771 ] } },
+{ "type": "Feature", "properties": { "name": "Bihar Sharif", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 85.524, 25.198 ] } },
+{ "type": "Feature", "properties": { "name": "Arrah", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 84.663, 25.556 ] } },
+{ "type": "Feature", "properties": { "name": "Begusarai", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 86.1272, 25.4182 ] } },
+{ "type": "Feature", "properties": { "name": "Katihar", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 87.5714, 25.5394 ] } },
+{ "type": "Feature", "properties": { "name": "Munger", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 86.4736, 25.3746 ] } },
+{ "type": "Feature", "properties": { "name": "Chapra", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 84.7476, 25.7808 ] } },
+{ "type": "Feature", "properties": { "name": "Saharsa", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 86.5968, 25.8791 ] } },
+{ "type": "Feature", "properties": { "name": "Hajipur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 85.2087, 25.6893 ] } },
+{ "type": "Feature", "properties": { "name": "Sasaram", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 84.0322, 24.9467 ] } },
+{ "type": "Feature", "properties": { "name": "Siwan", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 84.36, 26.22 ] } }
+]
+}

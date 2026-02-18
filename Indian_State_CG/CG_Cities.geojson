@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "CG_Cities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Raipur", "type": "Capital" }, "geometry": { "type": "Point", "coordinates": [ 81.6296, 21.2514 ] } },
+{ "type": "Feature", "properties": { "name": "Bilaspur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 82.1391, 22.0796 ] } },
+{ "type": "Feature", "properties": { "name": "Durg", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 81.2849, 21.1904 ] } },
+{ "type": "Feature", "properties": { "name": "Bhilai", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 81.3509, 21.1938 ] } },
+{ "type": "Feature", "properties": { "name": "Korba", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 82.7501, 22.3595 ] } },
+{ "type": "Feature", "properties": { "name": "Rajnandgaon", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 81.0297, 21.0972 ] } },
+{ "type": "Feature", "properties": { "name": "Jagdalpur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 82.0388, 19.0748 ] } },
+{ "type": "Feature", "properties": { "name": "Raigarh", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 83.395, 21.8974 ] } },
+{ "type": "Feature", "properties": { "name": "Ambikapur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 83.1952, 23.1179 ] } },
+{ "type": "Feature", "properties": { "name": "Dhamtari", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 81.5498, 20.7081 ] } },
+{ "type": "Feature", "properties": { "name": "Mahasamund", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 82.0944, 21.1117 ] } },
+{ "type": "Feature", "properties": { "name": "Kawardha", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 81.2346, 22.0112 ] } }
+]
+}

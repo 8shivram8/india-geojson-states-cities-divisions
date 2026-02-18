@@ -1,0 +1,23 @@
+{
+"type": "FeatureCollection",
+"name": "AP_Cities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Amaravati", "type": "Capital" }, "geometry": { "type": "Point", "coordinates": [ 80.516, 16.513 ] } },
+{ "type": "Feature", "properties": { "name": "Visakhapatnam", "type": "Metro" }, "geometry": { "type": "Point", "coordinates": [ 83.2185, 17.6868 ] } },
+{ "type": "Feature", "properties": { "name": "Vijayawada", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 80.648, 16.5062 ] } },
+{ "type": "Feature", "properties": { "name": "Guntur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 80.4428, 16.3008 ] } },
+{ "type": "Feature", "properties": { "name": "Tirupati", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 79.4192, 13.6288 ] } },
+{ "type": "Feature", "properties": { "name": "Kurnool", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 78.0373, 15.8281 ] } },
+{ "type": "Feature", "properties": { "name": "Nellore", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 79.9865, 14.4426 ] } },
+{ "type": "Feature", "properties": { "name": "Rajahmundry", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 81.804, 17.0005 ] } },
+{ "type": "Feature", "properties": { "name": "Kakinada", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 82.2475, 16.9891 ] } },
+{ "type": "Feature", "properties": { "name": "Anantapur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 77.6006, 14.6819 ] } },
+{ "type": "Feature", "properties": { "name": "Kadapa", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 78.8241, 14.4674 ] } },
+{ "type": "Feature", "properties": { "name": "Chittoor", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 79.1003, 13.2172 ] } },
+{ "type": "Feature", "properties": { "name": "Eluru", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 81.0952, 16.7107 ] } },
+{ "type": "Feature", "properties": { "name": "Ongole", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 80.0499, 15.5057 ] } },
+{ "type": "Feature", "properties": { "name": "Srikakulam", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 83.8975, 18.2949 ] } },
+{ "type": "Feature", "properties": { "name": "Vizianagaram", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 83.3956, 18.1066 ] } }
+]
+}

@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "JK_Cities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Srinagar", "type": "Capital" }, "geometry": { "type": "Point", "coordinates": [ 74.7973, 34.0837 ] } },
+{ "type": "Feature", "properties": { "name": "Jammu", "type": "Metro" }, "geometry": { "type": "Point", "coordinates": [ 74.857, 32.7266 ] } },
+{ "type": "Feature", "properties": { "name": "Leh", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 77.5771, 34.1526 ] } },
+{ "type": "Feature", "properties": { "name": "Anantnag", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 75.1487, 33.7311 ] } },
+{ "type": "Feature", "properties": { "name": "Baramulla", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 74.3436, 34.198 ] } },
+{ "type": "Feature", "properties": { "name": "Udhampur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 75.1419, 32.916 ] } },
+{ "type": "Feature", "properties": { "name": "Kathua", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 75.515, 32.384 ] } },
+{ "type": "Feature", "properties": { "name": "Kargil", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 76.1349, 34.5539 ] } },
+{ "type": "Feature", "properties": { "name": "Sopore", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 74.4667, 34.3 ] } },
+{ "type": "Feature", "properties": { "name": "Rajouri", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 74.3117, 33.3773 ] } },
+{ "type": "Feature", "properties": { "name": "Poonch", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 74.095, 33.7726 ] } },
+{ "type": "Feature", "properties": { "name": "Pulwama", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 74.8982, 33.8741 ] } }
+]
+}

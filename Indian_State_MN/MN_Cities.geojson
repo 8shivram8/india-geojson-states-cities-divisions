@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "MN_Cities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Imphal", "type": "Capital" }, "geometry": { "type": "Point", "coordinates": [ 93.9368, 24.817 ] } },
+{ "type": "Feature", "properties": { "name": "Thoubal", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 93.9997, 24.633 ] } },
+{ "type": "Feature", "properties": { "name": "Bishnupur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 93.7742, 24.6264 ] } },
+{ "type": "Feature", "properties": { "name": "Churachandpur", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 93.6773, 24.3329 ] } },
+{ "type": "Feature", "properties": { "name": "Senapati", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 94.0169, 25.2676 ] } },
+{ "type": "Feature", "properties": { "name": "Ukhrul", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 94.3593, 25.1031 ] } },
+{ "type": "Feature", "properties": { "name": "Tamenglong", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 93.51, 24.98 ] } },
+{ "type": "Feature", "properties": { "name": "Chandel", "type": "Major" }, "geometry": { "type": "Point", "coordinates": [ 94.04, 24.32 ] } }
+]
+}
